@@ -1,0 +1,74 @@
+{
+  "date": "2026-04-30",
+  "files": {
+    "references/lucide-icons.md": {
+      "size": 7651,
+      "mtime": 1777573032.618637,
+      "lines": 140
+    },
+    "references/nng-foundations.md": {
+      "size": 10494,
+      "mtime": 1777573862.8992443,
+      "lines": 163
+    },
+    "references/confidence-framework.md": {
+      "size": 6628,
+      "mtime": 1777573242.8359103,
+      "lines": 105
+    },
+    "references/design-decision-checklist.md": {
+      "size": 8799,
+      "mtime": 1777573194.6535375,
+      "lines": 200
+    },
+    "references/review-template.md": {
+      "size": 7431,
+      "mtime": 1777573924.6874306,
+      "lines": 188
+    },
+    "references/anti-defaultism.md": {
+      "size": 38237,
+      "mtime": 1777573543.3805406,
+      "lines": 566
+    },
+    "references/carbon-cell-components.md": {
+      "size": 9694,
+      "mtime": 1777572975.8751864,
+      "lines": 179
+    },
+    "references/font-pairings.md": {
+      "size": 11125,
+      "mtime": 1777573132.8594713,
+      "lines": 142
+    },
+    "references/universal-design-7-principles.md": {
+      "size": 7495,
+      "mtime": 1777572912.3353415,
+      "lines": 139
+    },
+    "references/nng-articles-index.md": {
+      "size": 44435,
+      "mtime": 1777573790.2855403,
+      "lines": 339
+    },
+    "scripts/self-review.py": {
+      "size": 10402,
+      "mtime": 1777574050.4928637,
+      "lines": 241
+    },
+    "scripts/update-articles.py": {
+      "size": 7228,
+      "mtime": 1777574003.8209574,
+      "lines": 198
+    }
+  },
+  "nng_article_count": 271,
+  "design_refs": {
+    "interactions": 0,
+    "font-pairings": 0,
+    "components": 0,
+    "layouts": 0,
+    "benchmarks": 0,
+    "flows": 0
+  }
+}
